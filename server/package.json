@@ -17,7 +17,7 @@
     "test:integration": "node --test test/database.integration.test.mjs test/migrations.integration.test.mjs"
   },
   "dependencies": {
-    "mysql2": "^3.24.6",
+    "mysql2": "^3.25.0",
     "nodemailer": "^10.0.15"
   }
 }
